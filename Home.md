@@ -77,6 +77,55 @@ The http protocol doesn't contain any “IF-MODIFIED-SINCE” line in the HTTP G
 
 9. Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell? 
 
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/7cd039ed-2038-4e81-9084-dc82dd3c15e1)
+
+10. Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIEDSINCE:” header?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/09af21b4-bf7f-467b-8258-cd89f48b37c6)
+
+11. What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/0662d4cb-daff-4b68-afe6-c6bd09635c2f)
+
+The status code and phase returned from the server is HTTP/1.1 304 not modified.The server didnt return thecontents of the file since the browser loaded it from its cache.
+
+12. How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/6d3690ea-47a7-4c15-95d8-d7cfb0ed207c)
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/d19282e1-cc5a-4c3c-9064-7cb3a131f1bc)
+
+
+13. Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/bdda3475-be52-4ad2-bbbd-6fb7a1093c8b)
+
+14. What is the status code and phrase in the response?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/5ef83835-6963-410c-af82-20a731601662)
+
+15. How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/e32da3c0-ff1b-42bd-a504-724f32282b1c)
+
+16. What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/f33556b8-8385-4d69-a668-e4d59aee96f4)
+
+17. When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/0c64ddef-4ccd-4c7d-8497-51dbcf7dbaeb)
+
+
+
+
+
+  
+
+
+
+
+
 
 
  
