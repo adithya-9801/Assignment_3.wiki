@@ -68,6 +68,15 @@ Your browser should display a very simple, one-line HTML file.
 _As the content displayed in the webpage is similar to the content present in the line based header, we can say that all headers are displayed and none of them are encrypted._
 
 
+8. Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET? 
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/1d9cbc1c-b0f8-426a-8bd7-5be498f70ede)
+
+The http protocol doesn't contain any “IF-MODIFIED-SINCE” line in the HTTP GET.
+
+
+9. Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell? 
+
 
 
  
