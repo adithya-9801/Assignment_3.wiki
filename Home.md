@@ -49,6 +49,27 @@ Your browser should display a very simple, one-line HTML file.
 
 
 4. What is the status code returned from the server to your browser?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/473405d2-3118-459c-a03f-dd259f412c6c)
+
+5. When was the HTML file that you are retrieving last modified at the server?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/40fef738-5d70-4459-bcea-62d1b1f83a0c)
+
+6. How many bytes of content are being returned to your browser?
+
+![image](https://github.com/adithya-9801/Assignment_3/assets/103358857/45b115c4-adfc-484d-88e5-323ccda7ccf0)
+
+7. By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
+
+![WhatsApp Image 2023-08-04 at 22 44 09](https://github.com/adithya-9801/Assignment_3/assets/103358857/6242331b-d614-4e62-86fa-8b9bf7d38c87)
+
+
+_As the content displayed in the webpage is similar to the content present in the line based header, we can say that all headers are displayed and none of them are encrypted._
+
+
+
+
  
 
 
